@@ -1,7 +1,7 @@
 {
-  "version": "1.8",
-  "code": 9,
-  "file": "AllDocs-1.8.apk",
-  "size": 3043352,
-  "notes": "Updates now arrive inside the app: you'll be asked when a new version is ready."
+  "version": "1.9",
+  "code": 10,
+  "file": "AllDocs-1.9.apk",
+  "size": 11084698,
+  "notes": "New PDF tools: merge, split, organise pages, compress, add or remove a password, images to PDF and text from an image. Scans can now be searchable PDFs, and the Text button reads the words on a scanned page (English and Afrikaans)."
 }
